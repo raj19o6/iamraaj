@@ -42,7 +42,7 @@ scripts/check.sh
 
 ### Adding a project
 
-The page is text only: no images. Add a row to the `Live demos` or `Client projects` list in `#work` (name, one line with the stack, and the live link as `rows__value`), and keep each section within its screen (the checks in `scripts/check.sh` cover links; look at 1440x900 and 390x844 for heights).
+The page is text only, styled as a film (see `DESIGN.md`). To add a live demo, copy a `reel__card` in `#work` (colour class `--a`, `--t`, `--i`, `--w` or `--m`; update the "Live demo NN / NN" counts) and, if you like, a card in the intro reel; a client project is one `<li>` in `.cast__grid`. Look at 1440x900 and 390x844, and replay the intro with `?intro`.
 
 Only state what the project's own README or code supports; the page makes no other claims.
 

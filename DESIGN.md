@@ -1,41 +1,43 @@
-# Design
+# Design: the film cut
 
-Built with the design-taste-frontend skill (tasteskill 2.5) on its kit (`public/assets/system.css`, `system.js`,
-`motion/`, `layout/layout.css`), copied in unchanged. The page's own CSS and JavaScript live in
-`public/assets/page.css` and `page.js` (files, not inline, so the Content-Security-Policy stays strict).
+iamraaj.in plays like a movie, by the owner's choice (Dec 2026). One page, white, text only; the opening titles stay black, so the curtain opens onto a bright screen.
+Files: `public/index.html`, `public/assets/film.css`, `film.js` (scroll reveals) and `boot.js` (runs in the head:
+the opening titles and the `js` / `played` classes). Files, not inline, so the Content-Security-Policy stays strict;
+no inline `style` attributes either (stagger delays are classes `.d1`-`.d4` or set by film.js).
+`404.html` still uses the older light kit (`system.css`, `motion/`, `layout/`).
 
-**Light theme only**, by the owner's choice: no dark mode (`<meta name="color-scheme" content="light">`).
-Text only, no images.
+## Sequence
 
-**Kind:** service (a person who is hired). **Deal:** hero `statement` (text only), nav `nav-centre`, close `close-word` (dealt
-`close-photo`; there is no photograph of the client), footer `footer-columns`, rhythm `surface-pairs` (Experience and
-Skills on `.ground-surface`), buttons `arrow`, mark `initial`, no moment (it needs pictures).
+1. **Opening titles** (`.intro`, ~14.5s: film leader 3-2-1 (0.7s a number), the "Jayraj Patel Pictures" studio card, "presents", a 23-card reel, title, poster credits; once a visit, skippable by any key/click/scroll, off under reduced motion
+   and without JS; `?intro` forces it): "Jayraj Patel presents", a reel of demo domains and stack words flicking
+   past faster and faster, the IAMRAAJ.IN title slam with a light pass, then black bars part like a curtain.
+2. **Title card:** JAYRAJ / PATEL (second line outlined) rises as the curtain parts; role, lead, two buttons, and a
+   poster-style billing block (Now, Since, Stack, Based in).
+3. **Ticker:** "Now showing" the five demo domains.
+4. **Scene 01, the work:** the five live demos as full-width cards that stack over each other (sticky), in the
+   intro's card colours; "Also starring" lists the client projects.
+5. **Scene 02, the credits:** experience as a centred credits roll, 70% / 60% box-office numbers, education.
+6. **Scene 03, cast and crew:** skills as end credits (label left of the gutter, names right).
+7. **Scene 04, coming soon:** a dark teaser for bAdmin (India-ready admin panels via MCP) in three acts: DPDP, GST, payroll.
+8. **Closing card:** "Now casting: Your project", Email Raaj.
 
-## Colour (palette `putty-black-teal`)
+## Colour
 
 | Token | Value | Use |
 |---|---|---|
-| `--p-bg` | `#dedad3` | Page ground (warm putty) |
-| `--p-surface` | `#d3cec6` | The surface band (Services, Stack) |
-| `--p-ink` | `#0a0a0a` | All text and lines |
-| `--p-muted` | `#5c5852` | Labels, a heading's grey half |
-| `--p-accent` / `--p-action` | `#256f82` | The one button, links, focus ring, the R mark |
-
-The interface stays neutral: one teal accent for the button, links and focus.
+| `--bg` | `#ffffff` | Page |
+| `--ink` | `#0a0a0a` | Text, solid button |
+| `--muted` / `--dim` | `#555555` / `#7a7a7a` | Body copy / labels |
+| `--teal` / `--teal-hi` | `#256f82` / `#1f6475` | Demo card, role line, numbers, links, focus |
+| `--putty` | `#e9e0d2` | Demo card |
 
 ## Type
 
-Hanken Grotesk for display and text, weight 400 for headings with -0.03em tracking (-0.038em at the largest sizes).
-
-## Pictures
-
-None, by the client's choice: the page is data, content and links. Live demos and client projects link to their sites.
+Hanken Grotesk 700 uppercase with tight tracking (-0.05em) for titles; small capitals tracked .3em for labels;
+the system monospace for the logo, dates, domains and logins.
 
 ## Motion
 
-- The hero enters once on load (kit), then the terminal card on the right rises in and types its commands
-  (`whoami`, `cat now.txt`, `cat stack.txt`, `ls live-demos/`); wide screens only (1100px and up).
-- Headings, rows and facts rise in as they scroll into view, a row at a time; the closing name rises letter by letter.
-- The two stats count up (kit, `data-m-count`); a thin teal line along the top shows reading progress.
-- Rows answer the pointer: a teal line draws in beside the row and its name takes the accent.
-- Everything rests under reduced motion; with no JavaScript every line simply shows.
+Only transform and opacity. Reveals rise in once on scroll; the reel cards shrink and dim as they leave (CSS view
+timeline) and the top progress line follows the scroll (CSS scroll timeline), where the browser supports them.
+Everything rests under reduced motion; with no JavaScript every line shows.

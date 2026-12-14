@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-type="service" data-radius="soft" data-buttons="arrow" data-motion>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -42,184 +42,199 @@
 </script>
 <link rel="canonical" href="https://iamraaj.in/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#dedad3">
+<meta name="theme-color" content="#ffffff">
 <meta name="color-scheme" content="light">
 <meta name="site-kind" content="other">
 <meta name="page-type" content="service">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/system.css">
-<link rel="stylesheet" href="/assets/motion/motion.css">
-<link rel="stylesheet" href="/assets/layout/layout.css">
-<link rel="stylesheet" href="/assets/page.css">
+<link rel="stylesheet" href="/assets/film.css">
 <script src="/assets/boot.js"></script>
 </head>
 <body>
-<!-- type: service, text only (the client asked for no images: data, content and links)
-     deal: hero statement (no picture), nav nav-centre, close close-word, footer footer-columns, rhythm surface-pairs (Experience and Skills), buttons arrow, mark initial
-     palette putty-black-teal, type hanken
-     facts: from the client's CV (Resume.pdf, Nov 2026) and the apps' own repos -->
-
-<div class="progress" aria-hidden="true"></div>
-<header class="nav nav--centre">
-  <div class="wrap nav__bar">
-    <a class="skip-link" href="#top">Skip to content</a>
-    <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">J</span>Jayraj Patel</a>
-    <nav class="nav__links" aria-label="Main">
-      <div class="nav__item"><a class="nav__link" href="#work">Work</a></div>
-      <div class="nav__item"><a class="nav__link" href="#experience">Experience</a></div>
-      <div class="nav__item"><a class="nav__link" href="#skills">Skills</a></div>
-    </nav>
-    <div class="nav__actions">
-      <a class="btn btn--primary" href="#contact">Contact Raaj</a>
-    </div>
-    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
-      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-    </button>
+<!-- iamraaj.in, the film cut: opening titles, a title card, the reel (live demos), the credits (experience,
+     skills) and a closing card. Text only. Facts from Raaj's CV (Nov 2026) and the apps' own repos. -->
+  <!-- the movie-style opening: plays once a visit, under 8s, skippable; boot.js turns it on, never without JS
+       or under reduced motion. Pure CSS timing; only transform and opacity animate. -->
+  <div class="intro" aria-hidden="true">
+    <div class="intro__leader"><i class="intro__ring"></i><i class="intro__ring intro__ring--in"></i><i class="intro__cross"></i><i class="intro__hand"></i><b>3</b><b>2</b><b>1</b></div>
+    <div class="intro__studio"><p>Jayraj Patel <span>Pictures</span></p></div>
+    <p class="intro__presents">presents</p>
+    <ol class="intro__reel">
+      <li class="intro__card intro__card--a"><b>billing.iamraaj.in</b><small>GST billing</small></li>
+      <li class="intro__card intro__card--w"><b>Go</b></li>
+      <li class="intro__card intro__card--t"><b>hr.iamraaj.in</b><small>Payroll and leave</small></li>
+      <li class="intro__card intro__card--m"><b>func main() {</b></li>
+      <li class="intro__card intro__card--i"><b>kavach.iamraaj.in</b><small>DPDP · ISO 27001 · SOC 2</small></li>
+      <li class="intro__card intro__card--w"><b>React</b></li>
+      <li class="intro__card intro__card--a"><b>project.iamraaj.in</b><small>Projects and hours</small></li>
+      <li class="intro__card intro__card--t"><b>70% faster</b><small>Backend at Humbingo</small></li>
+      <li class="intro__card intro__card--i"><b>property.iamraaj.in</b><small>Rent and leases</small></li>
+      <li class="intro__card intro__card--w"><b>Python</b></li>
+      <li class="intro__card intro__card--a"><b>Team of 6</b><small>Led at Humbingo</small></li>
+      <li class="intro__card intro__card--i"><b>PostgreSQL</b></li>
+      <li class="intro__card intro__card--m"><b>SELECT * FROM work;</b></li>
+      <li class="intro__card intro__card--t"><b>30+ doctors</b><small>Doctecq clinic system</small></li>
+      <li class="intro__card intro__card--a"><b>Docker</b></li>
+      <li class="intro__card intro__card--w"><b>Kubernetes</b></li>
+      <li class="intro__card intro__card--i"><b>10,000+ products</b><small>Eoptilab inventory</small></li>
+      <li class="intro__card intro__card--t"><b>Flux Render</b><small>Senior engineer, Go</small></li>
+      <li class="intro__card intro__card--w"><b>doctecqclinic.com</b></li>
+      <li class="intro__card intro__card--a"><b>hotelramaresidency.com</b></li>
+      <li class="intro__card intro__card--i"><b>60% faster deploys</b><small>Jenkins CI/CD</small></li>
+      <li class="intro__card intro__card--t"><b>bAdmin</b><small>Coming soon</small></li>
+      <li class="intro__card intro__card--a"><b>4+ years</b></li>
+    </ol>
+    <p class="intro__title"><span class="intro__word">iamraaj<em>.in</em></span><span class="intro__sheen"></span></p>
+    <p class="intro__tag">Full-stack developer &middot; Vadodara</p>
+    <p class="intro__credits">A <b>Jayraj Patel</b> production &middot; starring <b>Go</b> <b>Python</b> <b>React</b> &middot; backend by <b>PostgreSQL</b> &middot; shipped with <b>Docker</b> &middot; filmed in <b>Vadodara</b> &middot; now showing at <b>iamraaj.in</b></p>
+    <i class="intro__bar intro__bar--top"></i><i class="intro__bar intro__bar--bottom"></i>
+    <button class="intro__skip" type="button" tabindex="-1">Skip intro</button>
   </div>
+
+<a class="skip-link" href="#top">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="bar">
+  <a class="bar__logo" href="#top" aria-label="iamraaj.in, back to the top">iamraaj<em>.in</em></a>
+  <nav class="bar__nav" aria-label="Main">
+    <a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#next">Next</a><a href="#contact">Contact</a>
+  </nav>
 </header>
 
+<div class="letterbox" aria-hidden="true"><i></i><i></i><p class="letterbox__cap"></p></div>
+<div class="grain" aria-hidden="true"></div>
+
 <main id="top">
-  <section class="hero hero--statement" data-enter aria-labelledby="hero-h">
-    <div class="wrap"><div class="hero-text hero__in">
-      <div class="hero-top"><div class="hero-copy">
-        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Jayraj (Raaj) Patel</p>
-        <h1 id="hero-h">Full-stack developer in Vadodara</h1>
-        <p class="hero__lead">3+ years building complete web apps: Go and Python backends, React frontends, PostgreSQL and Docker. I work on the Go backend team at Flux Render, and led a team of six at Humbingo Technologies before that.</p>
-        <div class="btn-row">
-          <a class="btn btn--primary" href="#contact">Contact Raaj<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
-          <a class="btn btn--secondary" href="#work">See my work</a>
-        </div>
-      </div>
-      <aside class="term" aria-label="About Raaj, as a terminal session">
-        <div class="term__bar" aria-hidden="true"><i></i><i></i><i></i><span>raaj@vadodara: ~</span></div>
-        <div class="term__body">
-          <p class="term__cmd">whoami</p>
-          <p class="term__out">Jayraj Patel, full-stack developer</p>
-          <p class="term__cmd">cat now.txt</p>
-          <p class="term__out">Senior Software Engineer (Go) at Flux Render</p>
-          <p class="term__cmd">cat stack.txt</p>
-          <p class="term__out">Go &middot; Python &middot; React &middot; PostgreSQL &middot; Docker</p>
-          <p class="term__cmd">ls live-demos/</p>
-          <p class="term__out term__links"><a href="https://billing.iamraaj.in">billing</a> <a href="https://hr.iamraaj.in">hr</a> <a href="https://kavach.iamraaj.in">kavach</a> <a href="https://project.iamraaj.in">project</a> <a href="https://property.iamraaj.in">property</a></p>
-          <p class="term__cmd term__cmd--last" aria-hidden="true"><span class="term__caret"></span></p>
-        </div>
-      </aside>
-      </div>
-      <dl class="hero__facts">
-        <div><dt>Now</dt><dd>Senior Software Engineer (Go), Flux Render</dd></div>
-        <div><dt>Experience</dt><dd>3+ years, since September 2022</dd></div>
-        <div><dt>Stack</dt><dd>Go, Python, React, PostgreSQL</dd></div>
-        <div><dt>Based in</dt><dd>Vadodara, Gujarat</dd></div>
-      </dl>
-    </div></div>
-  </section>
-
-  <section class="section" id="work" aria-labelledby="work-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="work-h">Work you can open</h2></div>
-      <div class="grid grid--top">
-        <div class="span-6">
-          <h3 class="list-head">Live demos</h3>
-          <ul class="rows">
-            <li><span class="rows__name">Billing</span><p>Counter billing, GST invoices and stock for small shops. Go, PostgreSQL, React.</p><a class="rows__value link" href="https://billing.iamraaj.in">billing.iamraaj.in</a></li>
-            <li><span class="rows__name">HR</span><p>Attendance, leave and payroll with PF, ESI, professional tax and TDS. Go, PostgreSQL, React.</p><a class="rows__value link" href="https://hr.iamraaj.in">hr.iamraaj.in</a></li>
-            <li><span class="rows__name">Kavach</span><p>Compliance for DPDP, ISO 27001 and SOC 2: 51 controls, policies and evidence. Log in with demo@iamraaj.in, password kavach-demo-2026.</p><a class="rows__value link" href="https://kavach.iamraaj.in">kavach.iamraaj.in</a></li>
-            <li><span class="rows__name">Project</span><p>Client projects on a Kanban board, timesheets with billable hours, and payment milestones. Go, PostgreSQL, React. Log in with demo@iamraaj.in, password project-demo-2026.</p><a class="rows__value link" href="https://project.iamraaj.in">project.iamraaj.in</a></li>
-            <li><span class="rows__name">Property</span><p>Buildings, units, tenants and leases, with monthly rent invoices and maintenance requests. Go, PostgreSQL, React. Log in with demo@iamraaj.in, password property-demo-2026.</p><a class="rows__value link" href="https://property.iamraaj.in">property.iamraaj.in</a></li>
-          </ul>
-        </div>
-        <div class="span-6">
-          <h3 class="list-head">Client projects</h3>
-          <ul class="rows">
-            <li><span class="rows__name">Doctecq clinic system</span><p>Appointments, records and billing for more than 30 medical professionals. PHP.</p><a class="rows__value link" href="https://doctecqclinic.com">doctecqclinic.com</a></li>
-            <li><span class="rows__name">Hotel Rama Residency</span><p>Room booking with availability tracking; pages load 30% faster. React, PHP.</p><a class="rows__value link" href="https://hotelramaresidency.com">hotelramaresidency.com</a></li>
-            <li><span class="rows__name">Charotar Kisan GST invoicing</span><p>GST invoices in half the time, with finance controls per user. PHP, MySQL.</p><a class="rows__value link" href="https://sub.charotarkisan.com">sub.charotarkisan.com</a></li>
-            <li><span class="rows__name">Eoptilab inventory</span><p>10,000+ products, JWT and role-based access; 40% fewer stock errors. Django, React.</p><a class="rows__value link" href="https://webapp.eoptilab.com">webapp.eoptilab.com</a></li>
-            <li><span class="rows__name">Task management and live tracking</span><p>Task status and location over WebSockets, with role-based dashboards. Go, Gin.</p><span class="rows__value">Internal</span></li>
-          </ul>
-        </div>
-      </div>
+  <section class="title" aria-labelledby="hero-h">
+    <p class="label rv">A Jayraj Patel production</p>
+    <h1 class="title__name" id="hero-h"><span><span>Jayraj</span></span><span><span>Patel</span></span></h1>
+    <p class="title__role rv d1">Full-stack developer &middot; Vadodara</p>
+    <p class="title__lead rv d2">4+ years building complete web apps: Go and Python backends, React frontends, PostgreSQL and Docker. Senior Software Engineer (Go) at Flux Render; before that I led a team of six at Humbingo Technologies.</p>
+    <div class="title__cta rv d3">
+      <a class="btn btn--solid" href="#work">Watch the work<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      <a class="btn btn--ghost" href="#contact">Contact Raaj</a>
     </div>
+    <dl class="billing rv d4">
+      <div><dt>Now</dt><dd>Flux Render</dd></div>
+      <div><dt>Since</dt><dd>September 2022</dd></div>
+      <div><dt>Stack</dt><dd>Go, Python, React, PostgreSQL</dd></div>
+      <div><dt>Based in</dt><dd>Vadodara, Gujarat</dd></div>
+    </dl>
   </section>
 
-  <section class="section ground-surface" id="experience" aria-labelledby="experience-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="experience-h">Experience</h2><p>Engineering work in Vadodara and Anand, Gujarat, since September 2022.</p></div>
-      <div class="grid grid--top">
-        <ul class="rows span-7">
-          <li><span class="rows__name">Senior Software Engineer, Flux Render</span><p>Backend services in Go. Built a system agent that runs as a background service, its tasks on goroutines and channels. Mentor junior engineers.</p><span class="rows__value">Sep 2026 to now</span></li>
-          <li><span class="rows__name">Software Engineer, Humbingo Technologies</span><p>Led six developers on SaaS, ERP and compliance platforms for US clients, on Go, PostgreSQL, Docker and Kubernetes.</p><span class="rows__value">Nov 2023 to Sep 2026</span></li>
-          <li><span class="rows__name">Full Stack Developer, Doctecq Technologies</span><p>A clinic management system in PHP, used by more than 30 medical professionals.</p><span class="rows__value">Sep 2022 to Feb 2023</span></li>
-        </ul>
-        <div class="facts span-4 start-9">
-          <dl>
-            <div><dt class="t-small muted">Faster backend at Humbingo</dt><dd class="t-stat" data-m-count>70%</dd></div>
-            <div><dt class="t-small muted">Shorter deploys with Jenkins CI/CD</dt><dd class="t-stat" data-m-count>60%</dd></div>
-          </dl>
-          <div>
-            <h3>Education</h3>
-            <ul>
-              <li>BE, Computer Engineering, IIET Dharmaj, 2023 to 2026, CGPA 7.89</li>
-              <li>Diploma, Computer Engineering, IIET Dharmaj, 2020 to 2023, CGPA 9.37</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <div class="ticker" aria-hidden="true"><div class="ticker__track">
+    <span>Now showing <b>billing.iamraaj.in</b></span><span><b>hr.iamraaj.in</b></span><span><b>kavach.iamraaj.in</b></span><span><b>project.iamraaj.in</b></span><span><b>property.iamraaj.in</b></span><span>Go &middot; Python &middot; React &middot; PostgreSQL &middot; Docker</span>
+    <span>Now showing <b>billing.iamraaj.in</b></span><span><b>hr.iamraaj.in</b></span><span><b>kavach.iamraaj.in</b></span><span><b>project.iamraaj.in</b></span><span><b>property.iamraaj.in</b></span><span>Go &middot; Python &middot; React &middot; PostgreSQL &middot; Docker</span>
+  </div></div>
 
-  <section class="section ground-surface" id="skills" aria-labelledby="skills-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="skills-h">Skills. <span class="muted">From the database to the browser.</span></h2></div>
-      <ul class="rows rows--spec">
-        <li><span class="rows__name">Languages</span><p>Go, Python, TypeScript, JavaScript, PHP</p></li>
-        <li><span class="rows__name">Backend</span><p>Go (Gin, Fiber), REST API design, WebSockets, Django REST Framework, FastAPI, Flask</p></li>
-        <li><span class="rows__name">Concurrency and systems</span><p>Goroutines, channels, background services, system agents, low-level OS access, Linux</p></li>
-        <li><span class="rows__name">Databases</span><p>PostgreSQL, MySQL, MongoDB, query optimisation, indexing</p></li>
-        <li><span class="rows__name">DevOps and cloud</span><p>Docker, Kubernetes, Jenkins, CI/CD, AWS (EC2, S3), Prometheus, Grafana, Cloudflare</p></li>
-        <li><span class="rows__name">Architecture and security</span><p>Microservices, multi-tenant SaaS, RBAC, JWT authentication, OWASP practices</p></li>
-        <li><span class="rows__name">Frontend and mobile</span><p>React, Next.js, Redux, Tailwind CSS, Flutter</p></li>
-        <li><span class="rows__name">Testing</span><p>Cypress, Playwright, Selenium</p></li>
+  <section class="scene" id="work" data-scene="Scene 01 · The work" aria-labelledby="work-h">
+    <header class="slate">
+      <div class="clap rv" aria-hidden="true"><i class="clap__stick"></i><i class="clap__board"></i></div>
+      <p class="label rv">Scene 01 &middot; The work</p>
+      <h2 class="rv" data-decode id="work-h">Five apps <i>you can open</i></h2>
+      <p class="rv">My own products, live. Each one is a Go and PostgreSQL backend with a React front, running on my servers.</p>
+    </header>
+    <ol class="reel">
+      <li class="reel__card reel__card--a"><div class="reel__top"><span>Live demo 01 / 05</span><span>Go &middot; PostgreSQL &middot; React</span></div>
+        <h3 class="reel__name">billing.iamraaj.in</h3>
+        <div class="reel__foot"><p>Counter billing, GST invoices and stock for small shops.</p><a class="reel__go" href="https://billing.iamraaj.in">Open the demo<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div></li>
+      <li class="reel__card reel__card--t"><div class="reel__top"><span>Live demo 02 / 05</span><span>Go &middot; PostgreSQL &middot; React</span></div>
+        <h3 class="reel__name">hr.iamraaj.in</h3>
+        <div class="reel__foot"><p>Attendance, leave and payroll with PF, ESI, professional tax and TDS.</p><a class="reel__go" href="https://hr.iamraaj.in">Open the demo<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div></li>
+      <li class="reel__card reel__card--i"><div class="reel__top"><span>Live demo 03 / 05</span><span>Compliance</span></div>
+        <h3 class="reel__name">kavach.iamraaj.in</h3>
+        <div class="reel__foot"><p>Compliance for DPDP, ISO 27001 and SOC 2: 51 controls, policies and evidence.<small>Log in: demo@iamraaj.in / kavach-demo-2026</small></p><a class="reel__go" href="https://kavach.iamraaj.in">Open the demo<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div></li>
+      <li class="reel__card reel__card--w"><div class="reel__top"><span>Live demo 04 / 05</span><span>Go &middot; PostgreSQL &middot; React</span></div>
+        <h3 class="reel__name">project.iamraaj.in</h3>
+        <div class="reel__foot"><p>Client projects on a Kanban board, timesheets with billable hours, and payment milestones.<small>Log in: demo@iamraaj.in / project-demo-2026</small></p><a class="reel__go" href="https://project.iamraaj.in">Open the demo<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div></li>
+      <li class="reel__card reel__card--m"><div class="reel__top"><span>Live demo 05 / 05</span><span>Go &middot; PostgreSQL &middot; React</span></div>
+        <h3 class="reel__name">property.iamraaj.in</h3>
+        <div class="reel__foot"><p>Buildings, units, tenants and leases, with monthly rent invoices and maintenance requests.<small>Log in: demo@iamraaj.in / property-demo-2026</small></p><a class="reel__go" href="https://property.iamraaj.in">Open the demo<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div></li>
+    </ol>
+
+    <div class="cast">
+      <header class="slate">
+        <p class="label rv">Also starring</p>
+        <h2 class="rv" data-decode>Client <i>projects</i></h2>
+      </header>
+      <ul class="cast__grid" data-stagger>
+        <li class="rv"><h3>Doctecq clinic system</h3><p>Appointments, records and billing for more than 30 medical professionals. PHP.</p><a href="https://doctecqclinic.com">doctecqclinic.com</a></li>
+        <li class="rv"><h3>Hotel Rama Residency</h3><p>Room booking with availability tracking; pages load 30% faster. React, PHP.</p><a href="https://hotelramaresidency.com">hotelramaresidency.com</a></li>
+        <li class="rv"><h3>Charotar Kisan GST invoicing</h3><p>GST invoices in half the time, with finance controls per user. PHP, MySQL.</p><a href="https://sub.charotarkisan.com">sub.charotarkisan.com</a></li>
+        <li class="rv"><h3>Eoptilab inventory</h3><p>10,000+ products, JWT and role-based access; 40% fewer stock errors. Django, React.</p><a href="https://webapp.eoptilab.com">webapp.eoptilab.com</a></li>
+        <li class="rv"><h3>Task management and live tracking</h3><p>Task status and location over WebSockets, with role-based dashboards. Go, Gin.</p><span class="mono">Internal</span></li>
       </ul>
     </div>
   </section>
+
+  <section class="scene credits" id="experience" data-scene="Scene 02 · The credits" aria-labelledby="experience-h">
+    <header class="slate">
+      <div class="clap rv" aria-hidden="true"><i class="clap__stick"></i><i class="clap__board"></i></div>
+      <p class="label rv">Scene 02 &middot; The credits</p>
+      <h2 class="rv" data-decode id="experience-h">Experience</h2>
+      <p class="rv">Engineering work in Vadodara and Anand, Gujarat, since September 2022.</p>
+    </header>
+    <ol class="roll">
+      <li class="rv"><p class="label">Senior Software Engineer</p><h3 data-decode>Flux Render</h3><span class="when">Sep 2026 &mdash; now</span><p>Backend services in Go. Built a system agent that runs as a background service, its tasks on goroutines and channels. Mentor junior engineers.</p></li>
+      <li class="rv"><p class="label">Software Engineer &middot; Team lead</p><h3 data-decode>Humbingo Technologies</h3><span class="when">Nov 2023 &mdash; Sep 2026</span><p>Led six developers on SaaS, ERP and compliance platforms for US clients, on Go, PostgreSQL, Docker and Kubernetes.</p></li>
+      <li class="rv"><p class="label">Full Stack Developer</p><h3 data-decode>Doctecq Technologies</h3><span class="when">Sep 2022 &mdash; Feb 2023</span><p>A clinic management system in PHP, used by more than 30 medical professionals.</p></li>
+    </ol>
+    <dl class="boxoffice" data-stagger>
+      <div class="rv"><dt>Faster backend at Humbingo</dt><dd>70%</dd></div>
+      <div class="rv"><dt>Shorter deploys with Jenkins CI/CD</dt><dd>60%</dd></div>
+    </dl>
+    <div class="school rv">
+      <p class="label">Education</p>
+      <p>BE, Computer Engineering, IIET Dharmaj, 2023&ndash;2026, CGPA 7.89</p>
+      <p>Diploma, Computer Engineering, IIET Dharmaj, 2020&ndash;2023, CGPA 9.37</p>
+    </div>
+  </section>
+
+  <section class="scene credits" id="skills" data-scene="Scene 03 · Cast and crew" aria-labelledby="skills-h">
+    <header class="slate">
+      <div class="clap rv" aria-hidden="true"><i class="clap__stick"></i><i class="clap__board"></i></div>
+      <p class="label rv">Scene 03 &middot; Cast and crew</p>
+      <h2 class="rv" data-decode id="skills-h">Skills</h2>
+      <p class="rv">From the database to the browser.</p>
+    </header>
+    <dl class="endcredits" data-stagger>
+      <div class="rv"><dt>Languages</dt><dd>Go, Python, TypeScript, JavaScript, PHP</dd></div>
+      <div class="rv"><dt>Backend</dt><dd>Go (Gin, Fiber), REST API design, WebSockets, Django REST Framework, FastAPI, Flask</dd></div>
+      <div class="rv"><dt>Concurrency and systems</dt><dd>Goroutines, channels, background services, system agents, low-level OS access, Linux</dd></div>
+      <div class="rv"><dt>Databases</dt><dd>PostgreSQL, MySQL, MongoDB, query optimisation, indexing</dd></div>
+      <div class="rv"><dt>DevOps and cloud</dt><dd>Docker, Kubernetes, Jenkins, CI/CD, AWS (EC2, S3), Prometheus, Grafana, Cloudflare</dd></div>
+      <div class="rv"><dt>Architecture and security</dt><dd>Microservices, multi-tenant SaaS, RBAC, JWT authentication, OWASP practices</dd></div>
+      <div class="rv"><dt>Frontend and mobile</dt><dd>React, Next.js, Redux, Tailwind CSS, Flutter</dd></div>
+      <div class="rv"><dt>Testing</dt><dd>Cypress, Playwright, Selenium</dd></div>
+    </dl>
+  </section>
+  <section class="scene teaser" id="next" data-scene="Scene 04 · Coming soon" aria-labelledby="next-h">
+    <header class="slate">
+      <div class="clap rv" aria-hidden="true"><i class="clap__stick"></i><i class="clap__board"></i></div>
+      <p class="label rv">Scene 04 &middot; Coming soon</p>
+      <h2 class="rv" data-decode id="next-h">bAdmin</h2>
+      <p class="rv">Admin panels that know Indian rules. Ask your AI assistant for a consent log, a GST invoice screen or a payroll run, and bAdmin writes it into your own project: a Go backend and a React and Tailwind admin, built on what already runs in Billing, HR and Kavach.</p>
+    </header>
+    <ol class="teaser__acts" data-stagger>
+      <li class="rv"><span class="mono">Act I</span><h3>DPDP</h3><p>Consent records, privacy notices, access and erasure requests, a breach register and retention rules.</p><span class="label">First</span></li>
+      <li class="rv"><span class="mono">Act II</span><h3>GST</h3><p>CGST, SGST or IGST by place of supply, HSN and SAC codes, e-invoice ready.</p><span class="label">Next</span></li>
+      <li class="rv"><span class="mono">Act III</span><h3>Payroll</h3><p>PF, ESI, professional tax by state and TDS, with payslips.</p><span class="label">Then</span></li>
+    </ol>
+    <p class="teaser__bill rv">An open-source <b>MCP server</b> in <b>Go</b> &middot; reads your <b>PostgreSQL</b> &middot; writes code you own &middot; <b>in production</b></p>
+  </section>
 </main>
 
-<footer class="footer closing" id="contact" aria-labelledby="close-h">
-  <div class="wrap">
-    <div class="closing__cta close--word">
-      <div class="section-head--split">
-        <div><h2 id="close-h">Contact Raaj about a role or a project</h2><p class="t-lead">Based in Vadodara, Gujarat. First in Codethon, Code Fixing and Technical Debate competitions; guest lectures for engineering students.</p></div>
-        <div class="contact-ways">
-          <a class="btn btn--primary" href="mailto:ptl.raj292@gmail.com?subject=Hello%20Raaj">Email Raaj<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
-          <p class="contact-address">ptl.raj292@gmail.com</p>
-        </div>
-      </div>
-      <p class="close__word" aria-hidden="true">Jayraj Patel</p>
-    </div>
-    <div class="closing__links">
-      <div class="grid">
-        <div class="span-4 stack-4">
-          <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">J</span>Jayraj Patel</a>
-          <p class="footer__lede">Full-stack web apps in Go, React and PostgreSQL.</p>
-        </div>
-        <div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="https://billing.iamraaj.in">Billing demo</a></li><li><a href="https://hr.iamraaj.in">HR demo</a></li><li><a href="https://kavach.iamraaj.in">Kavach demo</a></li><li><a href="https://project.iamraaj.in">Project demo</a></li><li><a href="https://property.iamraaj.in">Property demo</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Experience</h3><ul><li><a href="#experience">Jobs</a></li><li><a href="#experience">Education</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Skills</h3><ul><li><a href="#skills">Stack</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Contact</h3><ul><li><a href="mailto:ptl.raj292@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/jayraj-patel-1b49441b3">LinkedIn</a></li><li><a href="https://github.com/raj19o6">GitHub</a></li></ul></div>
-      </div>
-      <div class="footer__legal">
-        <span>&copy; 2026 Jayraj Patel</span>
-        <div class="socials"></div>
-      </div>
-    </div>
-  </div>
+<footer class="finale" id="contact" data-scene="The end · Now casting" aria-labelledby="close-h">
+  <p class="label rv">Now casting</p>
+  <h2 class="rv" data-decode id="close-h">Your <span>project</span></h2>
+  <p class="rv">Starring Jayraj Patel. Contact Raaj about a role or a project. First in Codethon, Code Fixing and Technical Debate competitions; guest lectures for engineering students.</p>
+  <a class="btn btn--solid rv" href="mailto:ptl.raj292@gmail.com?subject=Hello%20Raaj">Email Raaj<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+  <p class="finale__mail rv">ptl.raj292@gmail.com</p>
+  <nav class="finale__links rv" aria-label="Elsewhere"><a href="https://www.linkedin.com/in/jayraj-patel-1b49441b3">LinkedIn</a><a href="https://github.com/raj19o6">GitHub</a></nav>
+  <div class="finale__legal"><span>&copy; 2026 Jayraj Patel</span><span>Vadodara, Gujarat</span></div>
 </footer>
 
-<script type="module" src="/assets/system.js"></script>
-<script type="module" src="/assets/motion/motion.js"></script>
-<script type="module" src="/assets/page.js"></script>
+<script type="module" src="/assets/film.js"></script>
 </body>
 </html>
